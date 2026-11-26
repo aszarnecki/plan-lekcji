@@ -1,5 +1,5 @@
 // Plik generowany przez scrape.js — nie edytuj ręcznie.
-window.SCHEDULE_META = {"generatedAt":"2026-11-18T11:49:59.950Z","classId":"*10","className":"ELE.02B"};
+window.SCHEDULE_META = {"generatedAt":"2026-11-26T16:58:44.927Z","classId":"*10","className":"ELE.02B"};
 window.WEEKENDS = [
  {
   "week": 36,
@@ -527,17 +527,17 @@ window.WEEKENDS = [
   ],
   "days": {
    "2026-12-19": [
-    "W1.01",
-    "W1.01",
-    "W1.01",
+    "P1.03",
+    "P1.03",
+    "K1.01",
     "K1.01",
     "K1.01",
     "K1.01"
    ],
    "2026-12-20": [
-    "W1.01",
-    "W1.01",
-    "W1.01",
+    "K1.01",
+    "K1.01",
+    "K1.01",
     "K1.02",
     "K1.02",
     "K1.02"
