@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T02:28:12.294Z",
+    "generatedAt": "2026-12-03T02:33:30.200Z",
     "classId": "*10",
     "className": "ELE.02B"
   },
@@ -540,8 +540,8 @@
         ]
       },
       "source": "cku",
-      "zjazd": true,
-      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_05_06_12.htm"
+      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_05_06_12.htm",
+      "zjazd": true
     },
     {
       "week": 50,
