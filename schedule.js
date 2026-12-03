@@ -1,5 +1,5 @@
 // Plik generowany przez scrape.js — nie edytuj ręcznie.
-window.SCHEDULE_META = {"generatedAt":"2026-11-26T16:58:44.927Z","classId":"*10","className":"ELE.02B"};
+window.SCHEDULE_META = {"generatedAt":"2026-12-03T02:28:12.294Z","classId":"*10","className":"ELE.02B"};
 window.WEEKENDS = [
  {
   "week": 36,
@@ -499,10 +499,45 @@ window.WEEKENDS = [
     "K2.01"
    ]
   },
-  "rooms": {},
-  "notes": {},
-  "source": "edupage",
-  "zjazd": true
+  "rooms": {
+   "2026-12-05": [
+    "131",
+    "131",
+    "131",
+    "131",
+    "131",
+    "131"
+   ],
+   "2026-12-06": [
+    "131",
+    "131",
+    "131",
+    "131",
+    "131",
+    "131"
+   ]
+  },
+  "notes": {
+   "2026-12-05": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "2026-12-06": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "source": "cku",
+  "zjazd": true,
+  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_05_06_12.htm"
  },
  {
   "week": 50,
