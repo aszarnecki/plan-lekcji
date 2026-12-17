@@ -1,5 +1,5 @@
 // Plik generowany przez scrape.js — nie edytuj ręcznie.
-window.SCHEDULE_META = {"generatedAt":"2026-12-17T06:19:11.771Z","classId":"*10","className":"ELE.02B"};
+window.SCHEDULE_META = {"generatedAt":"2026-12-17T13:14:51.429Z","classId":"*10","className":"ELE.02B"};
 window.WEEKENDS = [
  {
   "week": 36,
@@ -62,7 +62,8 @@ window.WEEKENDS = [
    ]
   },
   "source": "cku",
-  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_05_06_09.htm"
+  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_05_06_09.htm",
+  "zjazd": true
  },
  {
   "week": 37,
@@ -76,7 +77,8 @@ window.WEEKENDS = [
   },
   "rooms": {},
   "notes": {},
-  "source": "edupage"
+  "source": "edupage",
+  "zjazd": false
  },
  {
   "week": 38,
@@ -139,7 +141,8 @@ window.WEEKENDS = [
    ]
   },
   "source": "cku",
-  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_19_20_09.htm"
+  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_19_20_09.htm",
+  "zjazd": true
  },
  {
   "week": 39,
@@ -153,7 +156,8 @@ window.WEEKENDS = [
   },
   "rooms": {},
   "notes": {},
-  "source": "edupage"
+  "source": "edupage",
+  "zjazd": false
  },
  {
   "week": 40,
@@ -216,7 +220,8 @@ window.WEEKENDS = [
    ]
   },
   "source": "cku",
-  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_03_04_10.htm"
+  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_03_04_10.htm",
+  "zjazd": true
  },
  {
   "week": 41,
@@ -230,7 +235,8 @@ window.WEEKENDS = [
   },
   "rooms": {},
   "notes": {},
-  "source": "edupage"
+  "source": "edupage",
+  "zjazd": false
  },
  {
   "week": 42,
@@ -293,7 +299,8 @@ window.WEEKENDS = [
    ]
   },
   "source": "cku",
-  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_17_18_10.htm"
+  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_17_18_10.htm",
+  "zjazd": true
  },
  {
   "week": 43,
@@ -307,7 +314,8 @@ window.WEEKENDS = [
   },
   "rooms": {},
   "notes": {},
-  "source": "edupage"
+  "source": "edupage",
+  "zjazd": false
  },
  {
   "week": 45,
@@ -370,7 +378,8 @@ window.WEEKENDS = [
    ]
   },
   "source": "cku",
-  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_07_08_11.htm"
+  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_07_08_11.htm",
+  "zjazd": true
  },
  {
   "week": 46,
@@ -384,7 +393,8 @@ window.WEEKENDS = [
   },
   "rooms": {},
   "notes": {},
-  "source": "edupage"
+  "source": "edupage",
+  "zjazd": false
  },
  {
   "week": 47,
@@ -447,7 +457,8 @@ window.WEEKENDS = [
    ]
   },
   "source": "cku",
-  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_21_22_11.htm"
+  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_21_22_11.htm",
+  "zjazd": true
  },
  {
   "week": 48,
@@ -461,7 +472,8 @@ window.WEEKENDS = [
   },
   "rooms": {},
   "notes": {},
-  "source": "edupage"
+  "source": "edupage",
+  "zjazd": false
  },
  {
   "week": 49,
@@ -524,7 +536,8 @@ window.WEEKENDS = [
    ]
   },
   "source": "cku",
-  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_05_06_12.htm"
+  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_05_06_12.htm",
+  "zjazd": true
  },
  {
   "week": 50,
@@ -538,7 +551,8 @@ window.WEEKENDS = [
   },
   "rooms": {},
   "notes": {},
-  "source": "edupage"
+  "source": "edupage",
+  "zjazd": false
  },
  {
   "week": 51,
@@ -601,7 +615,8 @@ window.WEEKENDS = [
    ]
   },
   "source": "cku",
-  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_19_20_12.htm"
+  "ckuUrl": "https://cku.home.pl/plan_kkz/plan_19_20_12.htm",
+  "zjazd": true
  },
  {
   "week": 53,
@@ -615,7 +630,8 @@ window.WEEKENDS = [
   },
   "rooms": {},
   "notes": {},
-  "source": "edupage"
+  "source": "edupage",
+  "zjazd": false
  },
  {
   "week": 1,
@@ -643,7 +659,8 @@ window.WEEKENDS = [
   },
   "rooms": {},
   "notes": {},
-  "source": "edupage"
+  "source": "edupage",
+  "zjazd": true
  },
  {
   "week": 2,
@@ -657,7 +674,8 @@ window.WEEKENDS = [
   },
   "rooms": {},
   "notes": {},
-  "source": "edupage"
+  "source": "edupage",
+  "zjazd": false
  },
  {
   "week": 3,
@@ -685,7 +703,8 @@ window.WEEKENDS = [
   },
   "rooms": {},
   "notes": {},
-  "source": "edupage"
+  "source": "edupage",
+  "zjazd": true
  },
  {
   "week": 4,
@@ -699,6 +718,7 @@ window.WEEKENDS = [
   },
   "rooms": {},
   "notes": {},
-  "source": "edupage"
+  "source": "edupage",
+  "zjazd": false
  }
 ];
