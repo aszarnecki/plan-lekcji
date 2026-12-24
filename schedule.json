@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T01:27:38.995Z",
+    "generatedAt": "2026-12-24T01:56:50.874Z",
     "classId": "*10",
     "className": "ELE.02B"
   },
@@ -66,8 +66,7 @@
         ]
       },
       "source": "cku",
-      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_05_06_09.htm",
-      "zjazd": true
+      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_05_06_09.htm"
     },
     {
       "week": 37,
@@ -81,8 +80,7 @@
       },
       "rooms": {},
       "notes": {},
-      "source": "edupage",
-      "zjazd": false
+      "source": "edupage"
     },
     {
       "week": 38,
@@ -145,8 +143,7 @@
         ]
       },
       "source": "cku",
-      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_19_20_09.htm",
-      "zjazd": true
+      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_19_20_09.htm"
     },
     {
       "week": 39,
@@ -160,8 +157,7 @@
       },
       "rooms": {},
       "notes": {},
-      "source": "edupage",
-      "zjazd": false
+      "source": "edupage"
     },
     {
       "week": 40,
@@ -224,8 +220,7 @@
         ]
       },
       "source": "cku",
-      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_03_04_10.htm",
-      "zjazd": true
+      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_03_04_10.htm"
     },
     {
       "week": 41,
@@ -239,8 +234,7 @@
       },
       "rooms": {},
       "notes": {},
-      "source": "edupage",
-      "zjazd": false
+      "source": "edupage"
     },
     {
       "week": 42,
@@ -303,8 +297,7 @@
         ]
       },
       "source": "cku",
-      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_17_18_10.htm",
-      "zjazd": true
+      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_17_18_10.htm"
     },
     {
       "week": 43,
@@ -318,8 +311,7 @@
       },
       "rooms": {},
       "notes": {},
-      "source": "edupage",
-      "zjazd": false
+      "source": "edupage"
     },
     {
       "week": 45,
@@ -382,8 +374,7 @@
         ]
       },
       "source": "cku",
-      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_07_08_11.htm",
-      "zjazd": true
+      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_07_08_11.htm"
     },
     {
       "week": 46,
@@ -397,8 +388,7 @@
       },
       "rooms": {},
       "notes": {},
-      "source": "edupage",
-      "zjazd": false
+      "source": "edupage"
     },
     {
       "week": 47,
@@ -461,8 +451,7 @@
         ]
       },
       "source": "cku",
-      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_21_22_11.htm",
-      "zjazd": true
+      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_21_22_11.htm"
     },
     {
       "week": 48,
@@ -476,8 +465,7 @@
       },
       "rooms": {},
       "notes": {},
-      "source": "edupage",
-      "zjazd": false
+      "source": "edupage"
     },
     {
       "week": 49,
@@ -540,8 +528,7 @@
         ]
       },
       "source": "cku",
-      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_05_06_12.htm",
-      "zjazd": true
+      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_05_06_12.htm"
     },
     {
       "week": 50,
@@ -555,8 +542,7 @@
       },
       "rooms": {},
       "notes": {},
-      "source": "edupage",
-      "zjazd": false
+      "source": "edupage"
     },
     {
       "week": 51,
@@ -619,8 +605,7 @@
         ]
       },
       "source": "cku",
-      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_19_20_12.htm",
-      "zjazd": true
+      "ckuUrl": "https://cku.home.pl/plan_kkz/plan_19_20_12.htm"
     },
     {
       "week": 53,
@@ -634,8 +619,7 @@
       },
       "rooms": {},
       "notes": {},
-      "source": "edupage",
-      "zjazd": false
+      "source": "edupage"
     },
     {
       "week": 1,
@@ -663,8 +647,7 @@
       },
       "rooms": {},
       "notes": {},
-      "source": "edupage",
-      "zjazd": true
+      "source": "edupage"
     },
     {
       "week": 2,
@@ -678,8 +661,7 @@
       },
       "rooms": {},
       "notes": {},
-      "source": "edupage",
-      "zjazd": false
+      "source": "edupage"
     },
     {
       "week": 3,
@@ -707,8 +689,7 @@
       },
       "rooms": {},
       "notes": {},
-      "source": "edupage",
-      "zjazd": true
+      "source": "edupage"
     },
     {
       "week": 4,
@@ -722,8 +703,7 @@
       },
       "rooms": {},
       "notes": {},
-      "source": "edupage",
-      "zjazd": false
+      "source": "edupage"
     }
   ]
 }
